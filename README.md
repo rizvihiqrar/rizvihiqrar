@@ -1,8 +1,8 @@
 # Iqrar Rizvi
 
-**QA Analyst, QA Automation / SDET track** · Playwright · TypeScript · API testing · CI/CD · Performance and security testing
+Playwright · TypeScript · API testing · CI/CD · Performance and security testing
 
-QA Analyst with 2+ years in QA automation (Playwright, TypeScript, Azure DevOps, GitHub Actions, AI-assisted test generation), and 7+ years across support, training and QA, including bug replication and troubleshooting. I owned a 152-test Playwright regression suite running in Azure DevOps pipelines, with multi-environment validation, production deployments and the full defect lifecycle.
+QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, GitHub Actions, AI-assisted test generation) and 7+ years across support, training and QA, including bug replication and troubleshooting. I owned a 152-test Playwright regression suite running in Azure DevOps pipelines, with multi-environment validation, production deployments and the full defect lifecycle.
 
 **Skills:** Test automation · Regression testing · Test cases · Defect tracking · API testing · Agile/Scrum · Playwright · Cypress · TypeScript · Python · k6 · JMeter · Postman · SQL · GitHub Actions · Azure DevOps · Jira
 
