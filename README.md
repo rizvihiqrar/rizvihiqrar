@@ -48,7 +48,7 @@ I build automated tests that catch software bugs before customers do, and the pi
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
 
-**Beyond test code:** my [portfolio site](https://iqrar-rizvi.github.io/) also holds [training courses](https://iqrar-rizvi.github.io/#training), with lesson plans, quizzes and scoring guides, and [product case studies](https://iqrar-rizvi.github.io/#product) on deciding what to build, what to test and what to tell customers. The sample data in both is made up.
+**Beyond test code:** my [portfolio site](https://iqrar-rizvi.github.io/) also holds [training courses](https://iqrar-rizvi.github.io/#training), with lesson plans, quizzes and scoring guides, and [product case studies](https://iqrar-rizvi.github.io/#product) on deciding what to build, what to test and what to tell customers. The sample data in both is made up. It also has a small app, [Release Triage](https://iqrar-rizvi.github.io/apps/release-triage/), that works out which release notes, guides and replies a change needs.
 
 ---
 
