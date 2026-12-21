@@ -1,37 +1,27 @@
 # Iqrar Rizvi
 
-Playwright · TypeScript · API testing · CI/CD · Performance and security testing
+**I build automated tests that catch software bugs before customers do.** Playwright · TypeScript · API testing · CI/CD · Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/iqrar-rizvi)
 
-QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, GitHub Actions, AI-assisted test generation) and 7+ years across support, training and QA, including bug replication and troubleshooting. I owned a 152-test Playwright regression suite running in Azure DevOps pipelines, with multi-environment validation, production deployments and the full defect lifecycle.
-
-**Skills:** Test automation · Regression testing · Test cases · Defect tracking · API testing · Agile/Scrum · Playwright · Cypress · TypeScript · Python · k6 · JMeter · Postman · SQL · GitHub Actions · Azure DevOps · Jira
+- **At work, I cut a week of manual regression to an automated run of 1 to 3 hours.**
+- **AI-written tests: the review caught one that checked nothing** while the runner reported it as passing.
+- **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
 [![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C300-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-iqrar--rizvi-0a66c2)](https://www.linkedin.com/in/iqrar-rizvi)
-
-I build automated tests that catch software bugs before customers do, and the pipelines that run those tests every time code changes. Based in the Greater Toronto Area. [Let's talk on LinkedIn](https://www.linkedin.com/in/iqrar-rizvi).
 
 ## Start here
 
-- [**My portfolio site**](https://iqrar-rizvi.github.io/) brings together enablement, training, test automation, product and art work in one place.
-- [**The CI dashboard**](https://rizvihiqrar.github.io/qa-automation-platform/) shows the live pass rate and run time of every test run.
-- [**The AI-written-code scoreboard**](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/ai-written-code/scoreboard.md) shows which kind of test caught each mistake in AI-written code.
-- [**A root-cause write-up**](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/rca/01-login-hashing-blocked-the-api.md) shows how I found why one login slowed down every other request.
-- **For QA analyst roles:** a [test plan](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/test-strategy/test-plan.md) where every case traces to a rule, a [requirement review](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/docs/requirement-review) that read 43 acceptance criteria for what they leave out, a [sample bug report](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/packages/defect-report-linter/examples/good-report.md), and [exploratory testing sessions](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/exploratory-session-tracker/sessions).
-
-**At a glance**
-
-- **Week to hours.** In my current role, I turned a week-long manual regression process into an automated run of 1 to 3 hours.
-- **Bugs found, then guarded.** Load testing found a login slowdown, and designed tests found 9 defects that the existing tests had passed. Every fix has a test that I watched fail with the bug put back.
-- **Proof you can click.** About 3,300 automated checks run on every merge and every night. The [live CI dashboard](https://rizvihiqrar.github.io/qa-automation-platform/), the [test reports](https://rizvihiqrar.github.io/qa-automation-platform/reports/) and the [traceability matrix](https://rizvihiqrar.github.io/qa-automation-platform/reports/traceability/) show the results, and each project opens with a plain-English summary.
+- [**Portfolio site**](https://iqrar-rizvi.github.io/): enablement, training, test automation, product and art work
+- [**CI dashboard**](https://rizvihiqrar.github.io/qa-automation-platform/): live pass rate, run time and flaky results
+- [**AI-written-code scoreboard**](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/ai-written-code/scoreboard.md): which test caught each mistake
+- [**A root-cause write-up**](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/rca/01-login-hashing-blocked-the-api.md): why one login slowed every other request
 
 ### See it running
 
 | [![CI dashboard: pass rate and run time of the last CI runs](images/dashboard.png)](https://rizvihiqrar.github.io/qa-automation-platform/) | [![Traceability matrix: every API requirement with its test cases and latest results](images/traceability.png)](https://rizvihiqrar.github.io/qa-automation-platform/reports/traceability/) |
 |---|---|
-| **CI dashboard**: pass rate, run time and flaky results across recent runs, rebuilt after every run | **Traceability matrix**: each API requirement, the cases that check it, and their latest result |
+| **CI dashboard**: rebuilt after every run, with [test reports](https://rizvihiqrar.github.io/qa-automation-platform/reports/) | **Traceability matrix**: each API requirement, its cases and their latest result |
 
 [![Cypress running the test "a double click on Transfer moves the money once, on both accounts" against the banking UI. The test types a transfer of 0.750 KWD and double-clicks Transfer. The command log shows a single POST to /transfers returning 201. The page then shows the confirmation, a balance of 1.250 and one new entry in the statement.](images/double-click-transfer.gif)](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/packages/banking-api/cypress/e2e/idempotency.cy.ts)
 
@@ -39,7 +29,17 @@ I build automated tests that catch software bugs before customers do, and the pi
 
 ---
 
+## About me
+
+QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, GitHub Actions, AI-assisted test generation) and 7+ years across support, training and QA, including bug replication and troubleshooting. I owned a 152-test Playwright regression suite running in Azure DevOps pipelines, with multi-environment validation, production deployments and the full defect lifecycle.
+
+**For QA analyst roles:** a [test plan](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/test-strategy/test-plan.md) where every case traces to a rule, a [requirement review](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/docs/requirement-review) that read 43 acceptance criteria for what they leave out, a [sample bug report](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/packages/defect-report-linter/examples/good-report.md), and [exploratory testing sessions](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/exploratory-session-tracker/sessions).
+
+---
+
 ## Key projects
+
+About 3,300 automated checks run on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
@@ -79,7 +79,8 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 
 ---
 
-## What I do
+<details>
+<summary><b>What I do</b></summary>
 
 - **Automated testing** of web apps and APIs (Playwright, BDD with Cucumber, API contract checks against OpenAPI, and Python with pytest)
 - **CI/CD pipelines** that run tests on every change and block a release with a clear reason when something fails
@@ -89,31 +90,34 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 - **SQL data checks** that find records that don't add up and list the exact rows
 - **AI-assisted testing**: using AI to draft tests and code, then reviewing and testing what it produces
 
+</details>
+
 ---
 
 ## Roadmap
 
-| Item | Status | Link |
-|---|---|---|
-| Course: Testing money in software, with a quiz for each objective and a hands-on practical (built; the pilot is next) | Building | [packages/money-course](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course) |
-| Program documents on invented data, drafted by Claude, an AI assistant: statement of work and change-request templates with a test that finds work done without an approved change, a document review checklist with a script that finds figures, references and revisions that disagree, and customer feedback grouped into themes by an AI draft, with each theme checked against its quotes (December 2026) | Done | [program management](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/program-management/README.md) |
-| Monitoring as code with Checkly, drafted by Claude, an AI assistant: an API check and a browser check on two public sites, an email alert tested end to end (a failure email, then a recovery email), and four checks built to fail, each with a write-up of how its cause is found and explained to a customer (December 2026) | Done | [checkly-monitoring-demo](https://github.com/rizvihiqrar/checkly-monitoring-demo) |
-| Product and support documents on invented data: team lead and escalation coaching, a roadmap and discovery write-up, and system-design trade-off write-ups | Planned | [qa-automation-platform](https://github.com/rizvihiqrar/qa-automation-platform) |
-| Selenium side by side with Playwright: the same tests written in both, run in CI, with what each one makes easy or hard | Planned | [qa-automation-platform](https://github.com/rizvihiqrar/qa-automation-platform) |
+| Item | Status |
+|---|---|
+| [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
+| [Program documents](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/program-management/README.md) on invented data, drafted by Claude, an AI assistant | Done, December 2026 |
+| [Monitoring as code with Checkly](https://github.com/rizvihiqrar/checkly-monitoring-demo), drafted by Claude, an AI assistant | Done, December 2026 |
+| Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
 
-## Tools I use
+<details>
+<summary><b>Tools I use</b></summary>
 
 **Testing:** Playwright, Cypress, pytest, TypeScript, JavaScript, Python, Jest, Cucumber (BDD), k6, Postman and Newman, Pact (contract testing), fast-check (property-based testing), Stryker (mutation testing), axe-core, OWASP ZAP
 
 **Pipelines:** GitHub Actions, Azure DevOps, GitLab CI
 
-**Other:** Node.js, REST APIs, OpenAPI, FastAPI, SQL, Excel (openpyxl), Jira, Git
+**Other:** Node.js, REST APIs, OpenAPI, FastAPI, SQL, Excel (openpyxl), Jira, Git, Agile/Scrum, defect tracking
+
+</details>
 
 ---
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/iqrar-rizvi](https://www.linkedin.com/in/iqrar-rizvi)
-- Open to messages here on GitHub or on LinkedIn
+[Let's talk on LinkedIn](https://www.linkedin.com/in/iqrar-rizvi), or send a message here on GitHub.
