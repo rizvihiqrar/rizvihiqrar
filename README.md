@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C290-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C320-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -39,11 +39,11 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-About 3,290 automated checks run on every merge and every night, and each project opens with a plain-English summary.
+About 3,320 automated checks run on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
-| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My main project: 38 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,290 |
+| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My main project: 39 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,320 |
 | [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval. | 56 |
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
@@ -101,6 +101,7 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
 | [Program documents](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/program-management/README.md) on invented data, drafted by Claude, an AI assistant | Done, December 2026 |
 | [Monitoring as code with Checkly](https://github.com/rizvihiqrar/checkly-monitoring-demo), drafted by Claude, an AI assistant | Done, December 2026 |
+| [Sentry error reporting](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/sentry-error-demo): a handled and an unhandled error with the right release, no secrets, tested without sending anything | Done, December 2026 |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
