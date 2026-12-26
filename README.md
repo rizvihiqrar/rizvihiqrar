@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C450-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C470-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -39,7 +39,7 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-About 3,450 automated checks run on every merge and every night, and each project opens with a plain-English summary.
+About 3,470 automated checks run on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
