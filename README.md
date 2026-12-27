@@ -39,11 +39,14 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-About 3,520 automated checks run on every merge and every night, and each project opens with a plain-English summary.
+The main project runs about 3,520 automated checks on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
-| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My main project: 40 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
+| [**Workbench**](https://github.com/iqrar-rizvi/workbench) | Small browser tools for enablement and release work: Release Triage turns a release summary into the notes, KB update and training a change needs, and Release Gate gives a GO or NO-GO with the reasons. | 87 |
+| [**Applecroft**](https://github.com/iqrar-rizvi/applecroft) | A made-up HVAC company with five seeded data faults, the checks that catch them, five SOPs, Excel and PDF reports and a page that shows the results to five roles. | 72 |
+| [**success-enablement-playbook**](https://github.com/rizvihiqrar/success-enablement-playbook) | A docs-as-code enablement playbook for an imaginary product, with a workflow that opens a review task when a customer-facing change ships, and a practice simulator. | 14 |
+| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 40 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
 | [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval. | 56 |
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
@@ -101,7 +104,7 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
 | [API security and reliability checks](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/qa-practice-api): 21 tests for five of the OWASP API Top 10 risks, an error budget check that reads the real game-day log (99.5% of 1,000 requests), and a Start here section at the top of each public README | Done, December 2026 |
 | [AI eval gate](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/ai-eval-gate): two eval sets (50 bug reports, 40 real log windows) and a CI gate that blocks a prompt change that makes the answers worse, including a quote that is not in the log line it cites | Done, December 2026 |
-| Our own Playwright reporter, then Release Gate reads real CI results (JUnit or Playwright JSON) and keeps a record of who decided and why ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
+| Release Gate reads real CI results (JUnit or Playwright JSON) and keeps a record of who decided and why ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
@@ -109,11 +112,11 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 <details>
 <summary><b>Tools I use</b></summary>
 
-**Testing:** Playwright, Cypress, pytest, TypeScript, JavaScript, Python, Jest, Cucumber (BDD), k6, Postman and Newman, Pact (contract testing), fast-check (property-based testing), Stryker (mutation testing), axe-core, OWASP ZAP
+**Testing:** Playwright, Cypress, pytest, TypeScript, JavaScript, Python, Jest, Cucumber (BDD), k6, Apache JMeter, Postman and Newman, Pact (contract testing), fast-check (property-based testing), Stryker (mutation testing), axe-core, OWASP ZAP
 
-**Pipelines:** GitHub Actions, Azure DevOps, GitLab CI
+**Pipelines:** GitHub Actions, Azure DevOps, GitLab CI, Docker
 
-**Other:** Node.js, REST APIs, OpenAPI, FastAPI, SQL, Excel (openpyxl), Jira, Git, Agile/Scrum, defect tracking
+**Other:** Node.js, React, PostgreSQL, Sentry, OpenTelemetry, REST APIs, OpenAPI, FastAPI, SQL, Excel (openpyxl), Jira, Git, Agile/Scrum, defect tracking
 
 </details>
 
