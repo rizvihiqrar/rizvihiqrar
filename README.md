@@ -103,8 +103,8 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
 | [API security and reliability checks](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/qa-practice-api): 21 tests for five of the OWASP API Top 10 risks, an error budget check that reads the real game-day log (99.5% of 1,000 requests), and a Start here section at the top of each public README | Done, December 2026 |
-| [AI eval gate](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/ai-eval-gate): two eval sets (50 bug reports, 40 real log windows) and a CI gate that blocks a prompt change that makes the answers worse, including a quote that is not in the log line it cites | Done, December 2026 |
-| Release Gate reads real CI results (JUnit or Playwright JSON) and keeps a record of who decided and why ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
+| [Release Gate reads real CI results](https://iqrar-rizvi.github.io/workbench/#/release-gate): load Playwright JSON or JUnit XML files, get a go or no-go, and keep a record of who decided and why, with a written reason when a no-go ships | Done, December 2026 |
+| Release notes to test plan helper: paste release notes and get a regression checklist for the areas they touch ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
