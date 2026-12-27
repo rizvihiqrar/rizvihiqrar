@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C470-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C490-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -39,7 +39,7 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-About 3,470 automated checks run on every merge and every night, and each project opens with a plain-English summary.
+About 3,490 automated checks run on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
@@ -99,7 +99,7 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | Item | Status |
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
-| [AI eval gate](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/ai-eval-gate): 50 questions for a bug-triage prompt, and a CI gate that blocks a prompt change that makes the answers worse | Done, December 2026 |
+| [AI eval gate](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/ai-eval-gate): two eval sets (50 bug reports, 40 real log windows) and a CI gate that blocks a prompt change that makes the answers worse, including a quote that is not in the log line it cites | Done, December 2026 |
 | [Sentry error reporting](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/sentry-error-demo): a handled and an unhandled error with the right release, no secrets, tested without sending anything | Done, December 2026 |
 | Release Gate reads real CI results (JUnit or Playwright JSON) and keeps a record of who decided and why ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
