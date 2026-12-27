@@ -102,9 +102,9 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | Item | Status |
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
-| [Release Gate reads real CI results](https://iqrar-rizvi.github.io/workbench/#/release-gate): load Playwright JSON or JUnit XML files, get a go or no-go, and keep a record of who decided and why, with a written reason when a no-go ships | Done, December 2026 |
 | [Release test plan](https://iqrar-rizvi.github.io/workbench/#/release-test-plan): paste release notes and get a regression checklist by area, with checks for each kind of change, as Markdown to copy or download | Done, December 2026 |
-| Customer migration and adoption playbook: a written guide for moving a customer to a new system, with a timeline, roles and a training plan on invented data | Planned |
+| [Customer migration and adoption playbook](https://iqrar-rizvi.github.io/enablement/playbook/onboarding/customer-migration-playbook/): the seventh guide in the Tasklane playbook, with roles, a timeline, count checks on the data move and adoption signals at 30 and 90 days | Done, December 2026 |
+| Web troubleshooting guide for support engineers: how to read a browser's network and console tabs to write a useful bug report, on invented data | Planned |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
