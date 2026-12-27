@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C490-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C520-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -39,11 +39,11 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-About 3,490 automated checks run on every merge and every night, and each project opens with a plain-English summary.
+About 3,520 automated checks run on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
-| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My main project: 40 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,390 |
+| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My main project: 40 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
 | [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval. | 56 |
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
@@ -99,9 +99,9 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | Item | Status |
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
+| [API security and reliability checks](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/qa-practice-api): 21 tests for five of the OWASP API Top 10 risks, an error budget check that reads the real game-day log (99.5% of 1,000 requests), and a Start here section at the top of each public README | Done, December 2026 |
 | [AI eval gate](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/ai-eval-gate): two eval sets (50 bug reports, 40 real log windows) and a CI gate that blocks a prompt change that makes the answers worse, including a quote that is not in the log line it cites | Done, December 2026 |
-| [Sentry error reporting](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/sentry-error-demo): a handled and an unhandled error with the right release, no secrets, tested without sending anything | Done, December 2026 |
-| Release Gate reads real CI results (JUnit or Playwright JSON) and keeps a record of who decided and why ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
+| Our own Playwright reporter, then Release Gate reads real CI results (JUnit or Playwright JSON) and keeps a record of who decided and why ([Workbench](https://iqrar-rizvi.github.io/workbench/)) | Planned |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
