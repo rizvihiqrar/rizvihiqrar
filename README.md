@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~5%2C600-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~6%2C940-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -41,14 +41,14 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-The main project runs about 5,600 automated checks on every merge and every night, and each project opens with a plain-English summary.
+The main project runs about 6,940 automated checks on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
 | [**Workbench**](https://github.com/iqrar-rizvi/workbench) | Small browser tools for enablement and release work: Release Triage turns a release summary into the notes, KB update and training a change needs, and Release Gate gives a GO or NO-GO with the reasons. | 87 |
 | [**Applecroft**](https://github.com/iqrar-rizvi/applecroft) | A made-up HVAC company with five seeded data faults, the checks that catch them, five SOPs, Excel and PDF reports and a page that shows the results to five roles. | 72 |
 | [**success-enablement-playbook**](https://github.com/rizvihiqrar/success-enablement-playbook) | A docs-as-code enablement playbook for an imaginary product, with a workflow that opens a review task when a customer-facing change ships, and a practice simulator. | 14 |
-| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 45 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
+| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 47 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
 | [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval. | 56 |
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
@@ -104,9 +104,9 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | Item | Status |
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
-| [Upload audit](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/upload-audit): eight read-only SQL queries on a made-up service database find gaps, late entries, duplicates and cost drift, plus a static dashboard; and [Your First Safe Import](https://github.com/rizvihiqrar/success-enablement-playbook/tree/main/playbook/onboarding/safe-import), a practice lesson with seeded mistakes | Done, December 2026 |
-| [rollout-gate](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/rollout-gate): checks each stage of a rollout against error-rate and slow-request gates, rolls back for good on a breach; made-up service | Done, December 2026 |
 | [ap-controls](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/ap-controls): a three-way match of orders, receipts and invoices, and a vendor gate that says who to hold from payment; made-up files | Done, December 2026 |
+| [Enablement trackers](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/enablement-trackers) (onboarding paths and skills, month-end close, process health) and [schema-docs](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/schema-docs) (a data dictionary that fails when it goes stale); made-up data | Done, December 2026 |
+| [Support Knowledge Base Starter](https://github.com/rizvihiqrar/success-enablement-playbook/tree/main/playbook/knowledge-base): an article template, error lookup, search page and docs checks; invented product | Done, December 2026 |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
