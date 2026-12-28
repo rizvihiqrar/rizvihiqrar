@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C520-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~3%2C790-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -39,14 +39,14 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-The main project runs about 3,520 automated checks on every merge and every night, and each project opens with a plain-English summary.
+The main project runs about 3,790 automated checks on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
 | [**Workbench**](https://github.com/iqrar-rizvi/workbench) | Small browser tools for enablement and release work: Release Triage turns a release summary into the notes, KB update and training a change needs, and Release Gate gives a GO or NO-GO with the reasons. | 87 |
 | [**Applecroft**](https://github.com/iqrar-rizvi/applecroft) | A made-up HVAC company with five seeded data faults, the checks that catch them, five SOPs, Excel and PDF reports and a page that shows the results to five roles. | 72 |
 | [**success-enablement-playbook**](https://github.com/rizvihiqrar/success-enablement-playbook) | A docs-as-code enablement playbook for an imaginary product, with a workflow that opens a review task when a customer-facing change ships, and a practice simulator. | 14 |
-| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 40 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
+| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 41 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
 | [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval. | 56 |
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
@@ -102,9 +102,9 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | Item | Status |
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
-| [Repeated Claim Finder](https://iqrar-rizvi.github.io/workbench/#/claim-finder): paste docs pages and find sentences repeated on several pages, and the copies where one page adds a condition the others leave out; the same check runs on the playbook guides | Done, December 2026 |
 | [Alert Enrichment](https://iqrar-rizvi.github.io/workbench/#/alert-enrichment): paste an alert and see the customer, plan and response time, recent tickets with related ones marked, and a first step, from two small tables you edit; invented data | Done, December 2026 |
-| Omitted-step finder for docs: a read-only check that compares a how-to against the other pages on the same task and lists the steps it leaves out | Planned |
+| [Omitted-Step Finder](https://iqrar-rizvi.github.io/workbench/#/omitted-steps): write what each outcome needs, paste docs pages, and see which pages promise it but leave a step out; the same check runs on the playbook guides | Done, December 2026 |
+| [Import checks](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/import-checks): checks bulk-upload files against a column spec, writes the column docs from the same spec, and a runbook template for safe first runs; made-up imports | Done, December 2026 |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
