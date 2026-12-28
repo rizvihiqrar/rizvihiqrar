@@ -102,9 +102,9 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | Item | Status |
 |---|---|
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
-| [Web troubleshooting for support engineers](https://iqrar-rizvi.github.io/enablement/playbook/troubleshooting/web-troubleshooting-for-support/): the eighth Tasklane playbook guide, with three worked cases and a bug report checklist | Done, December 2026 |
 | [Escalation Router](https://iqrar-rizvi.github.io/workbench/#/escalation-router): write support routing rules as a table, enter a ticket and see its route, the rule that decided each step, rules that also fit, and loops | Done, December 2026 |
-| Repeated-claim finder for docs: a check that finds the same fact stated two different ways across a set of guides, on invented docs | Planned |
+| [Repeated Claim Finder](https://iqrar-rizvi.github.io/workbench/#/claim-finder): paste docs pages and find sentences repeated on several pages, and the copies where one page adds a condition the others leave out; the same check runs on the playbook guides | Done, December 2026 |
+| Alert enrichment for support triage: a small tool that adds the customer plan and recent tickets to an incoming alert so the first responder sees them at once, on invented data | Planned |
 | Product and support documents on invented data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
