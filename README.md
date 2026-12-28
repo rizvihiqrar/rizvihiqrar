@@ -1,6 +1,6 @@
 # Iqrar Rizvi
 
-**I build automated tests that catch software bugs before customers do.** Playwright · TypeScript · API testing · CI/CD · Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/iqrar-rizvi)
+**I make software releases and support work safer: release checks, enablement guides and automated tests that catch problems before customers do.** Playwright · TypeScript · API testing · CI/CD · Greater Toronto Area · [LinkedIn](https://www.linkedin.com/in/iqrar-rizvi)
 
 - **At work, I cut a week of manual regression to an automated run of 1 to 3 hours.**
 - **AI-written tests: the review caught one that checked nothing** while the runner reported it as passing.
@@ -31,7 +31,9 @@
 
 ## About me
 
-QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, GitHub Actions, AI-assisted test generation) and 7+ years across support, training and QA, including bug replication and troubleshooting. I owned a 152-test Playwright regression suite running in Azure DevOps pipelines, with multi-environment validation, production deployments and the full defect lifecycle.
+QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, GitHub Actions, AI-assisted test generation) and 7+ years across support, training and QA, including bug replication and troubleshooting. I owned a 152-test Playwright regression suite running in Azure DevOps pipelines, with multi-environment validation, production deployments and the full defect lifecycle. Lately I build enablement and operations tools (release gates, playbooks, docs checks, support workflows) on made-up data.
+
+**For enablement and operations roles:** the [Workbench](https://iqrar-rizvi.github.io/workbench/) of small tools (a release gate, a routing test bench, a docs claim and omitted-step finder), the [success enablement playbook](https://iqrar-rizvi.github.io/enablement/playbook/) with checks that read the guides, and [Applecroft](https://github.com/iqrar-rizvi/applecroft), a made-up company whose data problems the checks catch.
 
 **For QA analyst roles:** a [test plan](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/docs/test-strategy/test-plan.md) where every case traces to a rule, a [requirement review](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/docs/requirement-review) that read 43 acceptance criteria for what they leave out, a [sample bug report](https://github.com/rizvihiqrar/qa-automation-platform/blob/main/packages/defect-report-linter/examples/good-report.md), and [exploratory testing sessions](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/exploratory-session-tracker/sessions).
 
