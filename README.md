@@ -7,7 +7,7 @@
 - **Browsing p95 from 67 ms to 1 ms** after load testing found logins freezing the API.
 
 [![CI](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rizvihiqrar/qa-automation-platform/actions/workflows/ci.yml)
-[![Automated checks](https://img.shields.io/badge/automated%20checks-~8%2C490-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
+[![Automated checks](https://img.shields.io/badge/automated%20checks-~8%2C640-2ea44f)](https://github.com/rizvihiqrar/qa-automation-platform)
 [![Live dashboard](https://img.shields.io/badge/live-CI%20dashboard-0969da)](https://rizvihiqrar.github.io/qa-automation-platform/)
 
 ## Start here
@@ -41,16 +41,16 @@ QA Analyst with QA automation experience (Playwright, TypeScript, Azure DevOps, 
 
 ## Key projects
 
-The main project runs about 8,490 automated checks on every merge and every night, and each project opens with a plain-English summary.
+The main project runs about 8,640 automated checks on every merge and every night, and each project opens with a plain-English summary.
 
 | Project | What it is | Checks |
 |---|---|---:|
-| [**Workbench**](https://github.com/iqrar-rizvi/workbench) | Small browser tools for enablement and release work: Release Triage turns a release summary into the notes, KB update and training a change needs, Release Gate gives a GO or NO-GO with the reasons, and Story Readiness scores a user story before work starts. | 87 |
-| [**Applecroft**](https://github.com/iqrar-rizvi/applecroft) | A mock HVAC company with five built-in data faults, the checks that catch them, five SOPs, Excel and PDF reports, a report library, a report-versus-SQL checker, a cross-check page, a morning brief, a contract renewal tracker, a print-form previewer and a page that shows the results to five roles. | 206 |
+| [**Workbench**](https://github.com/iqrar-rizvi/workbench) | Small browser tools for enablement and release work: Release Triage turns a release summary into the notes, KB update and training a change needs, Release Gate gives a GO or NO-GO with the reasons, Story Readiness scores a user story before work starts, a form-template linter checks print forms, and a test-evidence pack turns results into one PDF. | 87 |
+| [**Applecroft**](https://github.com/iqrar-rizvi/applecroft) | A mock HVAC company with five built-in data faults, the checks that catch them, five SOPs, Excel and PDF reports, a report library, a report-versus-SQL checker, a cross-check page, a morning brief, a contract renewal tracker, a print-form previewer, a billing data checker, an equipment age and warranty map and a page that shows the results to five roles. | 206 |
 | [**success-enablement-playbook**](https://github.com/rizvihiqrar/success-enablement-playbook) | A docs-as-code enablement playbook for an imaginary product, with a workflow that opens a review task when a customer-facing change ships, and a practice simulator. | 14 |
-| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 68 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
-| [**data-analysis-portfolio**](https://github.com/rizvihiqrar/data-analysis-portfolio) | Seven small data-analysis projects: cleaning, funnel, A/B test, retention, a dashboard check, Citi Bike trips and a DuckDB speed test. Real public data where it is open, mock where not. | 66 |
-| [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval. | 56 |
+| [**qa-automation-platform**](https://github.com/rizvihiqrar/qa-automation-platform) | My largest project: 70 testing tools and test suites in one repository, with one CI pipeline. Browser and API tests, performance and security testing, test design, SQL data checks, HR and payroll data conversion checks, purchasing, inventory and shipping checks, and AI-assisted testing, each with its own README and results. | ~3,520 |
+| [**data-analysis-portfolio**](https://github.com/rizvihiqrar/data-analysis-portfolio) | Eight small data-analysis projects: cleaning, funnel, A/B test, retention, a dashboard check, Citi Bike trips, a DuckDB speed test and AI feedback themes checked against a fixed list. Real public data where it is open, mock where not. | 88 |
+| [cicd-pipeline-demo](https://github.com/rizvihiqrar/cicd-pipeline-demo) | One small API delivered by the same pipeline on GitHub Actions, GitLab CI and Azure DevOps: code checks, unit and integration tests, and a deployment step that needs approval, plus checks on the workflows themselves (no stored cloud keys, gated deploys), a keyless-login demo, an approval-gate drill and a Terraform pipeline. | 124 |
 
 Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibility-test-suite), [Playwright end-to-end](https://github.com/rizvihiqrar/playwright-demo-suite), [API](https://github.com/rizvihiqrar/api-test-suite)) are archived. Their work continues, in more depth, inside the main project.
 
@@ -107,8 +107,8 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 | [Testing money in software](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/money-course): a course on the banking API; the pilot is next | Building |
 | [Evidence pack](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/evidence-pack), [Story Readiness](https://iqrar-rizvi.github.io/workbench/#/story-readiness) and the [Applecroft](https://github.com/iqrar-rizvi/applecroft) report library, report-versus-SQL checker and cross-check page; all on mock data | Done, December 2026 |
 | [Free DevOps toolchain](https://github.com/rizvihiqrar/qa-automation-platform/tree/main/packages/release-pipeline): Linux drill, Git habits, Python ops tools, Docker, a release pipeline, Kubernetes, Terraform, monitoring and a GitOps demo, all on a mock service | Done, December 2026 |
-| [Parked QA and AI-system items](https://github.com/rizvihiqrar/qa-automation-platform): Playwright reporter, self-healing check, spec-to-tests, QA agent skill, agent limits, a broker, an MCP tool server, secure RAG, a knowledge graph and a multi-agent hand-off; plus an [AI product plan](https://github.com/rizvihiqrar/product-portfolio) and the data-analysis repo | Done, December 2026 |
-| Product and support documents on mock data (team lead and escalation coaching, roadmap and discovery, system-design trade-offs), and the same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
+| [Enablement and operations additions](https://github.com/rizvihiqrar/success-enablement-playbook): five more playbook guides (escalation coaching, roadmap write-up, trade-offs, statement of work, training audit), [three help desk home labs](https://github.com/rizvihiqrar/training-portfolio/tree/main/05-help-desk-labs), [DevOps pipeline checks](https://github.com/rizvihiqrar/cicd-pipeline-demo), a [C# Playwright starter](https://github.com/rizvihiqrar/csharp-playwright-starter), and two new Workbench tools plus two Applecroft pages; all on mock data | Done, December 2026 |
+| The same tests written in Selenium and Playwright, run in CI, with what each makes easy or hard ([main project](https://github.com/rizvihiqrar/qa-automation-platform)) | Planned |
 
 ---
 
