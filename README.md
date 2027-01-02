@@ -127,4 +127,4 @@ Three earlier suites ([accessibility](https://github.com/rizvihiqrar/accessibili
 
 ## Contact
 
-[Let's talk on LinkedIn](https://www.linkedin.com/in/iqrar-rizvi), or send a message here on GitHub.
+[Let's talk on LinkedIn](https://www.linkedin.com/in/iqrar-rizvi), email [iqrar.h.rizvi@gmail.com](mailto:iqrar.h.rizvi@gmail.com), or send a message here on GitHub.
